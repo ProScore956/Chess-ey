@@ -1,0 +1,6 @@
+{
+  "name": "Best Move Chess",
+  "description": "An interactive chess analysis board powered by Stockfish 19. Choose your side, move pieces for both players, and instantly see the strongest move and evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
